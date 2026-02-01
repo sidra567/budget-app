@@ -1,0 +1,150 @@
+.transaction-list-container {
+  background: white;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+.list-title {
+  font-size: 24px;
+  font-weight: 700;
+  color: #212121;
+  margin: 0 0 24px 0;
+}
+
+.transaction-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.transaction-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px;
+  border-radius: 10px;
+  transition: transform 0.2s, box-shadow 0.2s;
+  border-left: 4px solid;
+}
+
+.transaction-item.income {
+  background-color: #E8F5E9;
+  border-left-color: #4CAF50;
+}
+
+.transaction-item.expense {
+  background-color: #FFEBEE;
+  border-left-color: #FF5722;
+}
+
+.transaction-item:hover {
+  transform: translateX(4px);
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.transaction-info {
+  flex: 1;
+}
+
+.transaction-main {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 6px;
+}
+
+.transaction-description {
+  font-size: 16px;
+  font-weight: 600;
+  color: #212121;
+  margin: 0;
+}
+
+.transaction-category {
+  font-size: 12px;
+  font-weight: 600;
+  color: white;
+  background-color: #757575;
+  padding: 4px 12px;
+  border-radius: 12px;
+  text-transform: capitalize;
+}
+
+.transaction-date {
+  font-size: 14px;
+  color: #757575;
+  margin: 0;
+}
+
+.transaction-right {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.transaction-amount {
+  font-size: 20px;
+  font-weight: 700;
+  margin: 0;
+}
+
+.income-text {
+  color: #4CAF50;
+}
+
+.expense-text {
+  color: #FF5722;
+}
+
+.transaction-actions {
+  display: flex;
+  gap: 8px;
+}
+
+.action-button {
+  background: white;
+  border: 2px solid #E0E0E0;
+  padding: 8px 12px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 16px;
+  transition: all 0.2s;
+}
+
+.action-button:hover {
+  transform: scale(1.1);
+  border-color: #2196F3;
+}
+
+.action-button:active {
+  transform: scale(0.95);
+}
+
+.empty-state {
+  text-align: center;
+  padding: 60px 20px;
+  color: #757575;
+  font-size: 16px;
+}
+
+@media (max-width: 768px) {
+  .transaction-list-container {
+    padding: 20px;
+  }
+
+  .transaction-item {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 16px;
+  }
+
+  .transaction-right {
+    width: 100%;
+    justify-content: space-between;
+  }
+
+  .transaction-amount {
+    font-size: 18px;
+  }
+}

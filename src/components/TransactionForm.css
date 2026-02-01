@@ -1,0 +1,94 @@
+.transaction-form-container {
+  width: 100%;
+}
+
+.form-title {
+  font-size: 20px;
+  font-weight: 700;
+  color: #212121;
+  margin: 0 0 24px 0;
+  text-align: center;
+}
+
+.transaction-form {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.form-field {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.form-field label {
+  font-size: 14px;
+  font-weight: 600;
+  color: #212121;
+}
+
+.form-field input,
+.form-field select {
+  padding: 12px;
+  border: 2px solid #E0E0E0;
+  border-radius: 8px;
+  font-size: 16px;
+  color: #212121;
+  background-color: white;
+  transition: border-color 0.3s;
+}
+
+.form-field input:focus,
+.form-field select:focus {
+  outline: none;
+  border-color: #2196F3;
+}
+
+.form-field select {
+  cursor: pointer;
+}
+
+.form-actions {
+  display: flex;
+  gap: 12px;
+  margin-top: 8px;
+}
+
+.submit-button,
+.cancel-button {
+  flex: 1;
+  padding: 14px;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.3s, transform 0.2s;
+}
+
+.submit-button {
+  background-color: #2196F3;
+  color: white;
+}
+
+.submit-button:hover {
+  background-color: #1976D2;
+}
+
+.submit-button:active {
+  transform: scale(0.98);
+}
+
+.cancel-button {
+  background-color: #757575;
+  color: white;
+}
+
+.cancel-button:hover {
+  background-color: #616161;
+}
+
+.cancel-button:active {
+  transform: scale(0.98);
+}
